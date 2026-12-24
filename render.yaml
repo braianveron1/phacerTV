@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: phacertv-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python servidor.py
+    envVars:
+      - key: ALLOWED_ORIGINS
+        sync: false   # tu URL de Vercel, ej: https://phacertv.vercel.app

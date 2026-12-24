@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.keystore
+*.apk
+*.zip
+*.m3u
+.env
+.vercel/
